@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MULTI Muse</string>
+    <string name="version_badge">v21 پریمیم</string>
+
+    <string name="nav_workspace">ورک اسپیس</string>
+    <string name="nav_accounts">اکاؤنٹس</string>
+    <string name="nav_prompts">پرامپٹس</string>
+    <string name="nav_support">سپورٹ</string>
+
+    <string name="voice_shortcut">وائس شارٹ کٹ</string>
+    <string name="reload_page">ری لوڈ</string>
+    <string name="session_saved">سیشن محفوظ ہے</string>
+    <string name="session_isolated">الگ پروفائل</string>
+    <string name="session_shared">شیئرڈ موڈ</string>
+    <string name="switched_to">%1$s پر منتقل ہو گیا</string>
+    <string name="tap_to_switch">فوری اکاؤنٹ بدلنے کے لیے ٹیپ کریں</string>
+
+    <string name="accounts_title">8 Muse AI اکاؤنٹس</string>
+    <string name="accounts_subtitle">لاگ ان/لاگ آؤٹ کے بغیر فوری تبدیلی اور محفوظ سیشن۔</string>
+    <string name="status_active">فعال</string>
+    <string name="status_ready">تیار</string>
+    <string name="status_standby">اسٹینڈ بائی</string>
+    <string name="btn_open">کھولیں</string>
+    <string name="btn_edit">ترمیم</string>
+    <string name="btn_clear_session">صاف کریں</string>
+    <string name="edit_slot_title">اکاؤنٹ سلاٹ %1$d ترمیم کریں</string>
+    <string name="label_slot_name">اکاؤنٹ کا نام</string>
+    <string name="label_slot_url">ورک اسپیس URL</string>
+    <string name="btn_save">محفوظ کریں</string>
+    <string name="btn_cancel">منسوخ</string>
+    <string name="slot_saved_msg">اکاؤنٹ اپڈیٹ ہو گیا</string>
+    <string name="slot_cleared_title">سیشن ڈیٹا صاف کریں؟</string>
+    <string name="slot_cleared_desc">صرف %1$s کا ڈیٹا ہٹایا جائے گا۔ باقی اکاؤنٹس لاگ ان رہیں گے۔</string>
+    <string name="slot_cleared_msg">%1$s کا سیشن صاف کر دیا گیا</string>
+    <string name="multi_profile_ok">اس ڈیوائس پر ہر اکاؤنٹ کے لیے الگ پروفائل فعال ہے۔</string>
+    <string name="multi_profile_warn">مکمل علیحدگی کے لیے Android WebView اپڈیٹ کریں۔</string>
+
+    <string name="voice_prompt_hint">%1$s کے لیے بولیں…</string>
+    <string name="voice_fallback_title">وائس شارٹ کٹ</string>
+    <string name="voice_fallback_desc">اس ڈیوائس پر وائس سروس دستیاب نہیں۔ اپنا پرامپٹ لکھیں:</string>
+    <string name="voice_injected">پرامپٹ %1$s میں شامل اور کاپی ہو گیا</string>
+    <string name="btn_insert">شامل و کاپی کریں</string>
+
+    <string name="prompts_title">پرامپٹ لائبریری</string>
+    <string name="prompts_subtitle">فعال Muse اکاؤنٹ میں بھیجنے کے لیے تیار پرامپٹس۔</string>
+    <string name="search_prompts_hint">پرامپٹ تلاش کریں…</string>
+    <string name="cat_all">سب</string>
+    <string name="cat_writing">تحریر</string>
+    <string name="cat_coding">کوڈنگ</string>
+    <string name="cat_marketing">مارکیٹنگ</string>
+    <string name="cat_research">تحقیق</string>
+    <string name="btn_add_prompt">نیا پرامپٹ</string>
+    <string name="btn_use_prompt">بھیجیں</string>
+    <string name="btn_copy">کاپی</string>
+    <string name="copied_toast">کلپ بورڈ پر کاپی ہو گیا</string>
+    <string name="prompt_title_hint">عنوان</string>
+    <string name="prompt_body_hint">پرامپٹ تحریر…</string>
+    <string name="prompt_deleted">پرامپٹ حذف ہو گیا</string>
+    <string name="prompt_saved">پرامپٹ محفوظ ہو گیا</string>
+    <string name="empty_prompts">کوئی پرامپٹ نہیں ملا۔</string>
+
+    <string name="support_title">سپورٹ سینٹر</string>
+    <string name="support_subtitle">کیپ الائیو الرٹس، زبان اور کمیونٹی مدد۔</string>
+    <string name="keep_alive_title">کیپ الائیو نوٹیفکیشنز</string>
+    <string name="keep_alive_desc">اپنے فعال سلاٹ کو نوٹیفکیشن بار میں فوری دستیاب رکھیں۔</string>
+    <string name="keep_alive_running">کیپ الائیو فعال</string>
+    <string name="keep_alive_stopped">کیپ الائیو بند</string>
+    <string name="notif_channel_name">کیپ الائیو سیشنز</string>
+    <string name="notif_channel_desc">Muse AI اکاؤنٹس تیزی سے بدلنے کے لیے مستقل نوٹیفکیشن۔</string>
+    <string name="notif_title">MULTI Muse · %1$s</string>
+    <string name="notif_body">%1$d سلاٹس تیار · واپس جانے کے لیے ٹیپ کریں</string>
+    <string name="notif_action_next">اگلا</string>
+    <string name="notif_action_stop">روکیں</string>
+
+    <string name="language_title">زبان</string>
+    <string name="language_desc">ایپ کی زبان منتخب کریں۔ اردو اور عربی خودکار طور پر RTL ہوتی ہیں۔</string>
+
+    <string name="telegram_title">ٹیلیگرام کمیونٹی</string>
+    <string name="telegram_desc">اپڈیٹس، پرامپٹ پیکس اور براہ راست سپورٹ کے لیے شامل ہوں۔</string>
+    <string name="telegram_btn">ٹیلیگرام کمیونٹی میں شامل ہوں</string>
+    <string name="telegram_error">ٹیلیگرام لنک نہیں کھل سکا۔</string>
+
+    <string name="faq_title">فوری مدد و سوالات</string>
+    <string name="faq_q1">8 سیشنز لاگ ان کیسے رہتے ہیں؟</string>
+    <string name="faq_a1">ہر سلاٹ اپنی الگ WebView اسٹوریج پروفائل استعمال کرتا ہے۔</string>
+    <string name="faq_q2">کیپ الائیو نوٹیفکیشن کیوں فعال کریں؟</string>
+    <string name="faq_a2">یہ ایپ کو پس منظر میں فعال رکھتا ہے اور فوری سوئچ دیتا ہے۔</string>
+    <string name="faq_q3">وائس شارٹ کٹ کیسے کام کرتا ہے؟</string>
+    <string name="faq_a3">مائیک ٹیپ کر کے بولیں، پرامپٹ خودکار طور پر درج ہو جائے گا۔</string>
+    <string name="footer_edition">MULTI Muse Mobile v21 پریمیم · کلین وائٹ ایڈیشن</string>
+
+    <string name="web_error_title">صفحہ لوڈ نہیں ہو سکا</string>
+    <string name="web_error_desc">انٹرنیٹ کنکشن یا سلاٹ URL چیک کریں۔</string>
+    <string name="btn_retry">دوبارہ کوشش کریں</string>
+    <string name="btn_open_browser">براؤزر میں کھولیں</string>
+    <string name="invalid_url">درست https:// URL درج کریں</string>
+</resources>

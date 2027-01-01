@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MULTI Muse</string>
+    <string name="version_badge">v21 بريميوم</string>
+
+    <string name="nav_workspace">مساحة العمل</string>
+    <string name="nav_accounts">الحسابات</string>
+    <string name="nav_prompts">الأوامر</string>
+    <string name="nav_support">الدعم</string>
+
+    <string name="voice_shortcut">الاختصار الصوتي</string>
+    <string name="reload_page">تحديث</string>
+    <string name="session_saved">الجلسة محفوظة</string>
+    <string name="session_isolated">ملف معزول</string>
+    <string name="session_shared">وضع مشترك</string>
+    <string name="switched_to">تم التبديل إلى %1$s</string>
+    <string name="tap_to_switch">اضغط للتبديل الفوري بين الحسابات</string>
+
+    <string name="accounts_title">8 حسابات Muse AI</string>
+    <string name="accounts_subtitle">تبديل فوري وجلسات محفوظة دون عناء تسجيل الدخول والخروج.</string>
+    <string name="status_active">نشط</string>
+    <string name="status_ready">جاهز</string>
+    <string name="status_standby">استعداد</string>
+    <string name="btn_open">فتح</string>
+    <string name="btn_edit">تعديل</string>
+    <string name="btn_clear_session">مسح</string>
+    <string name="edit_slot_title">تعديل الحساب رقم %1$d</string>
+    <string name="label_slot_name">اسم الحساب</string>
+    <string name="label_slot_url">رابط مساحة العمل</string>
+    <string name="btn_save">حفظ</string>
+    <string name="btn_cancel">إلغاء</string>
+    <string name="slot_saved_msg">تم تحديث الحساب</string>
+    <string name="slot_cleared_title">مسح بيانات الجلسة؟</string>
+    <string name="slot_cleared_desc">سيتم مسح ملفات الارتباط لـ %1$s فقط وتبقى بقية الحسابات مسجلة.</string>
+    <string name="slot_cleared_msg">تم مسح جلسة %1$s</string>
+    <string name="multi_profile_ok">الملفات المعزولة لكل حساب نشطة على هذا الجهاز.</string>
+    <string name="multi_profile_warn">حدّث Android WebView لعزل كامل لجميع الحسابات الثمانية.</string>
+
+    <string name="voice_prompt_hint">تحدث بالأمر لحساب %1$s…</string>
+    <string name="voice_fallback_title">الاختصار الصوتي</string>
+    <string name="voice_fallback_desc">التعرف الصوتي غير متوفر حالياً. اكتب الأمر السريع:</string>
+    <string name="voice_injected">تم إدراج الأمر في %1$s ونسخه</string>
+    <string name="btn_insert">إدراج ونسخ</string>
+
+    <string name="prompts_title">مكتبة الأوامر</string>
+    <string name="prompts_subtitle">أوامر جاهزة للإرسال مباشرة إلى حساب Muse النشط.</string>
+    <string name="search_prompts_hint">ابحث في الأوامر…</string>
+    <string name="cat_all">الكل</string>
+    <string name="cat_writing">الكتابة</string>
+    <string name="cat_coding">البرمجة</string>
+    <string name="cat_marketing">التسويق</string>
+    <string name="cat_research">البحث</string>
+    <string name="btn_add_prompt">أمر جديد</string>
+    <string name="btn_use_prompt">إرسال</string>
+    <string name="btn_copy">نسخ</string>
+    <string name="copied_toast">تم النسخ إلى الحافظة</string>
+    <string name="prompt_title_hint">العنوان</string>
+    <string name="prompt_body_hint">نص الأمر…</string>
+    <string name="prompt_deleted">تم حذف الأمر</string>
+    <string name="prompt_saved">تم حفظ الأمر</string>
+    <string name="empty_prompts">لا توجد أوامر مطابقة.</string>
+
+    <string name="support_title">مركز الدعم</string>
+    <string name="support_subtitle">إشعارات البقاء نشطاً، اللغة، ومجتمع تيليجرام.</string>
+    <string name="keep_alive_title">إشعارات البقاء نشطاً</string>
+    <string name="keep_alive_desc">أبقِ حسابك النشط متاحاً بسرعة من شريط الإشعارات.</string>
+    <string name="keep_alive_running">البقاء نشطاً مفعّل</string>
+    <string name="keep_alive_stopped">البقاء نشطاً متوقف</string>
+    <string name="notif_channel_name">جلسات البقاء نشطاً</string>
+    <string name="notif_channel_desc">إشعار مستمر للتبديل السريع بين حسابات Muse AI.</string>
+    <string name="notif_title">MULTI Muse · %1$s</string>
+    <string name="notif_body">%1$d حسابات جاهزة · اضغط للمتابعة</string>
+    <string name="notif_action_next">التالي</string>
+    <string name="notif_action_stop">إيقاف</string>
+
+    <string name="language_title">اللغة</string>
+    <string name="language_desc">اختر لغة التطبيق. تتحول الأردية والعربية تلقائياً إلى RTL.</string>
+
+    <string name="telegram_title">مجتمع تيليجرام</string>
+    <string name="telegram_desc">احصل على التحديثات وحزم الأوامر والدعم المباشر من المجتمع.</string>
+    <string name="telegram_btn">انضم إلى مجتمع تيليجرام</string>
+    <string name="telegram_error">تعذر فتح رابط تيليجرام.</string>
+
+    <string name="faq_title">المساعدة السريعة</string>
+    <string name="faq_q1">كيف تبقى 8 جلسات مسجلة الدخول؟</string>
+    <string name="faq_a1">يستخدم كل حساب ملف تخزين WebView معزول خاص به.</string>
+    <string name="faq_q2">لماذا تفعيل إشعارات البقاء نشطاً؟</string>
+    <string name="faq_a2">يبقي التطبيق جاهزاً في الخلفية ويسهل التبديل الفوري.</string>
+    <string name="faq_q3">كيف يعمل الاختصار الصوتي؟</string>
+    <string name="faq_a3">اضغط الميكروفون وتحدث ليتم إدراج النص ونسخه تلقائياً.</string>
+    <string name="footer_edition">MULTI Muse Mobile v21 بريميوم · النسخة البيضاء الأنيقة</string>
+
+    <string name="web_error_title">تعذر تحميل الصفحة</string>
+    <string name="web_error_desc">تحقق من اتصال الإنترنت أو رابط الحساب.</string>
+    <string name="btn_retry">إعادة المحاولة</string>
+    <string name="btn_open_browser">فتح في المتصفح</string>
+    <string name="invalid_url">أدخل رابط https:// صحيحاً</string>
+</resources>

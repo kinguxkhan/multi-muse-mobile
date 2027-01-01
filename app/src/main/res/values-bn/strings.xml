@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MULTI Muse</string>
+    <string name="version_badge">v21 প্রিমিয়াম</string>
+
+    <string name="nav_workspace">ওয়ার্কস্পেস</string>
+    <string name="nav_accounts">অ্যাকাউন্ট</string>
+    <string name="nav_prompts">প্রম্পট</string>
+    <string name="nav_support">সাপোর্ট</string>
+
+    <string name="voice_shortcut">ভয়েস শর্টকাট</string>
+    <string name="reload_page">রিলোড</string>
+    <string name="session_saved">সেশন সেভ আছে</string>
+    <string name="session_isolated">আলাদা প্রোফাইল</string>
+    <string name="session_shared">শেয়ার্ড মোড</string>
+    <string name="switched_to">%1$s-এ পরিবর্তন হয়েছে</string>
+    <string name="tap_to_switch">তাৎক্ষণিক অ্যাকাউন্ট পরিবর্তনের জন্য ট্যাপ করুন</string>
+
+    <string name="accounts_title">৮টি Muse AI অ্যাকাউন্ট</string>
+    <string name="accounts_subtitle">লগইন/লগআউটের ঝামেলা ছাড়াই তাৎক্ষণিক পরিবর্তন ও স্থায়ী সেশন।</string>
+    <string name="status_active">সক্রিয়</string>
+    <string name="status_ready">প্রস্তুত</string>
+    <string name="status_standby">স্ট্যান্ডবাই</string>
+    <string name="btn_open">খুলুন</string>
+    <string name="btn_edit">সম্পাদনা</string>
+    <string name="btn_clear_session">মুছুন</string>
+    <string name="edit_slot_title">অ্যাকাউন্ট স্লট %1$d সম্পাদনা</string>
+    <string name="label_slot_name">অ্যাকাউন্টের নাম</string>
+    <string name="label_slot_url">ওয়ার্কস্পেস URL</string>
+    <string name="btn_save">সেভ করুন</string>
+    <string name="btn_cancel">বাতিল</string>
+    <string name="slot_saved_msg">অ্যাকাউন্ট আপডেট হয়েছে</string>
+    <string name="slot_cleared_title">সেশন ডেটা মুছবেন?</string>
+    <string name="slot_cleared_desc">শুধুমাত্র %1$s-এর কুকি ও ক্যাশ মুছে যাবে। বাকি অ্যাকাউন্টগুলো লগইন থাকবে।</string>
+    <string name="slot_cleared_msg">%1$s-এর সেশন মুছে ফেলা হয়েছে</string>
+    <string name="multi_profile_ok">এই ডিভাইসে প্রতিটি অ্যাকাউন্টের আলাদা প্রোফাইল সক্রিয় আছে।</string>
+    <string name="multi_profile_warn">সম্পূর্ণ আইসোলেশনের জন্য Android System WebView আপডেট করুন।</string>
+
+    <string name="voice_prompt_hint">%1$s-এর জন্য বলুন…</string>
+    <string name="voice_fallback_title">ভয়েস শর্টকাট</string>
+    <string name="voice_fallback_desc">এই ডিভাইসে স্পিচ রিকগনাইজার নেই। দ্রুত প্রম্পট লিখে দিন:</string>
+    <string name="voice_injected">%1$s-এ প্রম্পট যুক্ত ও কপি হয়েছে</string>
+    <string name="btn_insert">যুক্ত ও কপি</string>
+
+    <string name="prompts_title">প্রম্পট লাইব্রেরি</string>
+    <string name="prompts_subtitle">সক্রিয় অ্যাকাউন্টে পাঠানোর জন্য প্রস্তুত প্রম্পট।</string>
+    <string name="search_prompts_hint">প্রম্পট খুঁজুন…</string>
+    <string name="cat_all">সব</string>
+    <string name="cat_writing">লেখালেখি</string>
+    <string name="cat_coding">কোডিং</string>
+    <string name="cat_marketing">মার্কেটিং</string>
+    <string name="cat_research">রিসার্চ</string>
+    <string name="btn_add_prompt">নতুন প্রম্পট</string>
+    <string name="btn_use_prompt">পাঠান</string>
+    <string name="btn_copy">কপি</string>
+    <string name="copied_toast">ক্লিপবোর্ডে কপি হয়েছে</string>
+    <string name="prompt_title_hint">শিরোনাম</string>
+    <string name="prompt_body_hint">প্রম্পট লিখুন…</string>
+    <string name="prompt_deleted">প্রম্পট মুছে ফেলা হয়েছে</string>
+    <string name="prompt_saved">প্রম্পট সেভ হয়েছে</string>
+    <string name="empty_prompts">কোনো প্রম্পট পাওয়া যায়নি।</string>
+
+    <string name="support_title">সাপোর্ট সেন্টার</string>
+    <string name="support_subtitle">কিপ-অ্যালাইভ নোটিফিকেশন, ভাষা এবং কমিউনিটি সহায়তা।</string>
+    <string name="keep_alive_title">কিপ-অ্যালাইভ নোটিফিকেশন</string>
+    <string name="keep_alive_desc">ব্যাকগ্রাউন্ডে সক্রিয় স্লট প্রস্তুত ও দ্রুত অ্যাক্সেসে রাখুন।</string>
+    <string name="keep_alive_running">কিপ-অ্যালাইভ চালু</string>
+    <string name="keep_alive_stopped">কিপ-অ্যালাইভ বন্ধ</string>
+    <string name="notif_channel_name">কিপ-অ্যালাইভ সেশন</string>
+    <string name="notif_channel_desc">দ্রুত Muse AI অ্যাকাউন্ট পরিবর্তনের স্থায়ী নোটিফিকেশন।</string>
+    <string name="notif_title">MULTI Muse · %1$s</string>
+    <string name="notif_body">%1$dটি স্লট প্রস্তুত · ফিরে যেতে ট্যাপ করুন</string>
+    <string name="notif_action_next">পরবর্তী</string>
+    <string name="notif_action_stop">বন্ধ</string>
+
+    <string name="language_title">ভাষা</string>
+    <string name="language_desc">অ্যাপের ভাষা নির্বাচন করুন। উর্দু ও আরবি স্বয়ংক্রিয়ভাবে RTL হবে।</string>
+
+    <string name="telegram_title">টেলিগ্রাম কমিউনিটি</string>
+    <string name="telegram_desc">আপডেট, প্রম্পট প্যাক এবং সরাসরি সাপোর্টের জন্য যোগ দিন।</string>
+    <string name="telegram_btn">টেলিগ্রাম কমিউনিটিতে যোগ দিন</string>
+    <string name="telegram_error">টেলিগ্রাম লিংক খোলা যায়নি।</string>
+
+    <string name="faq_title">সহায়তা ও প্রশ্নোত্তর</string>
+    <string name="faq_q1">৮টি সেশন কীভাবে লগইন থাকে?</string>
+    <string name="faq_a1">প্রতিটি স্লট আলাদা WebView স্টোরেজ প্রোফাইল ব্যবহার করে।</string>
+    <string name="faq_q2">কিপ-অ্যালাইভ নোটিফিকেশন কেন চালু করবেন?</string>
+    <string name="faq_a2">এটি অ্যাপটিকে ব্যাকগ্রাউন্ডে সক্রিয় রাখে এবং নোটিফিকেশন থেকেই সুইচ করা যায়।</string>
+    <string name="faq_q3">ভয়েস শর্টকাট কীভাবে কাজ করে?</string>
+    <string name="faq_a3">মাইক আইকনে ট্যাপ করে বললে প্রম্পটটি সরাসরি ইনপুটে যুক্ত ও কপি হবে।</string>
+    <string name="footer_edition">MULTI Muse Mobile v21 প্রিমিয়াম · ক্লিন হোয়াইট এডিশন</string>
+
+    <string name="web_error_title">পেজ লোড করা যায়নি</string>
+    <string name="web_error_desc">ইন্টারনেট সংযোগ অথবা স্লট URL পরীক্ষা করুন।</string>
+    <string name="btn_retry">আবার চেষ্টা করুন</string>
+    <string name="btn_open_browser">ব্রাউজারে খুলুন</string>
+    <string name="invalid_url">সঠিক https:// URL লিখুন</string>
+</resources>

@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MULTI Muse</string>
+    <string name="version_badge">v21 Premium</string>
+
+    <string name="nav_workspace">Espacio</string>
+    <string name="nav_accounts">Cuentas</string>
+    <string name="nav_prompts">Prompts</string>
+    <string name="nav_support">Soporte</string>
+
+    <string name="voice_shortcut">Atajo de Voz</string>
+    <string name="reload_page">Recargar</string>
+    <string name="session_saved">Sesión guardada</string>
+    <string name="session_isolated">Perfil aislado</string>
+    <string name="session_shared">Modo compartido</string>
+    <string name="switched_to">Cambiado a %1$s</string>
+    <string name="tap_to_switch">Toca para cambiar de cuenta al instante</string>
+
+    <string name="accounts_title">8 Cuentas Muse AI</string>
+    <string name="accounts_subtitle">Cambio instantáneo con sesiones persistentes. Sin iniciar/cerrar sesión.</string>
+    <string name="status_active">Activa</string>
+    <string name="status_ready">Lista</string>
+    <string name="status_standby">En espera</string>
+    <string name="btn_open">Abrir</string>
+    <string name="btn_edit">Editar</string>
+    <string name="btn_clear_session">Limpiar</string>
+    <string name="edit_slot_title">Editar Cuenta %1$d</string>
+    <string name="label_slot_name">Nombre de la cuenta</string>
+    <string name="label_slot_url">URL del espacio</string>
+    <string name="btn_save">Guardar</string>
+    <string name="btn_cancel">Cancelar</string>
+    <string name="slot_saved_msg">Cuenta actualizada</string>
+    <string name="slot_cleared_title">¿Borrar datos de sesión?</string>
+    <string name="slot_cleared_desc">Esto elimina cookies y caché solo de %1$s. Las demás siguen conectadas.</string>
+    <string name="slot_cleared_msg">Sesión borrada para %1$s</string>
+    <string name="multi_profile_ok">Los perfiles aislados por cuenta están activos en este dispositivo.</string>
+    <string name="multi_profile_warn">Actualiza Android WebView para aislamiento completo de las 8 cuentas.</string>
+
+    <string name="voice_prompt_hint">Habla tu prompt para %1$s…</string>
+    <string name="voice_fallback_title">Atajo de Voz</string>
+    <string name="voice_fallback_desc">Reconocimiento de voz no disponible. Escribe tu prompt rápido:</string>
+    <string name="voice_injected">Prompt insertado en %1$s y copiado</string>
+    <string name="btn_insert">Insertar y copiar</string>
+
+    <string name="prompts_title">Biblioteca de Prompts</string>
+    <string name="prompts_subtitle">Prompts listos para enviar a tu cuenta Muse activa.</string>
+    <string name="search_prompts_hint">Buscar prompts…</string>
+    <string name="cat_all">Todos</string>
+    <string name="cat_writing">Escritura</string>
+    <string name="cat_coding">Código</string>
+    <string name="cat_marketing">Marketing</string>
+    <string name="cat_research">Investigación</string>
+    <string name="btn_add_prompt">Nuevo Prompt</string>
+    <string name="btn_use_prompt">Enviar</string>
+    <string name="btn_copy">Copiar</string>
+    <string name="copied_toast">Copiado al portapapeles</string>
+    <string name="prompt_title_hint">Título</string>
+    <string name="prompt_body_hint">Texto del prompt…</string>
+    <string name="prompt_deleted">Prompt eliminado</string>
+    <string name="prompt_saved">Prompt guardado</string>
+    <string name="empty_prompts">No hay prompts que coincidan.</string>
+
+    <string name="support_title">Centro de Soporte</string>
+    <string name="support_subtitle">Alertas Keep-Alive, idioma y comunidad en Telegram.</string>
+    <string name="keep_alive_title">Notificaciones Keep-Alive</string>
+    <string name="keep_alive_desc">Mantén tu cuenta activa accesible en la barra de notificaciones.</string>
+    <string name="keep_alive_running">Keep-Alive activo</string>
+    <string name="keep_alive_stopped">Keep-Alive en pausa</string>
+    <string name="notif_channel_name">Sesiones Keep-Alive</string>
+    <string name="notif_channel_desc">Notificación persistente para cambiar entre cuentas Muse AI.</string>
+    <string name="notif_title">MULTI Muse · %1$s</string>
+    <string name="notif_body">%1$d cuentas listas · Toca para continuar</string>
+    <string name="notif_action_next">Siguiente</string>
+    <string name="notif_action_stop">Detener</string>
+
+    <string name="language_title">Idioma</string>
+    <string name="language_desc">Elige el idioma. Urdu y árabe cambian automáticamente a RTL.</string>
+
+    <string name="telegram_title">Comunidad de Telegram</string>
+    <string name="telegram_desc">Recibe actualizaciones, packs de prompts y soporte directo.</string>
+    <string name="telegram_btn">Unirse a Telegram</string>
+    <string name="telegram_error">No se pudo abrir el enlace de Telegram.</string>
+
+    <string name="faq_title">Ayuda Rápida</string>
+    <string name="faq_q1">¿Cómo se mantienen 8 sesiones abiertas?</string>
+    <string name="faq_a1">Cada espacio usa su propio perfil de almacenamiento WebView aislado.</string>
+    <string name="faq_q2">¿Por qué activar Keep-Alive?</string>
+    <string name="faq_a2">Mantiene la app lista en segundo plano y permite cambiar de cuenta rápidamente.</string>
+    <string name="faq_q3">¿Cómo funciona el Atajo de Voz?</string>
+    <string name="faq_a3">Toca el micrófono, dicta tu prompt y se pegará y copiará automáticamente.</string>
+    <string name="footer_edition">MULTI Muse Mobile v21 Premium · Edición Blanca</string>
+
+    <string name="web_error_title">No se pudo cargar la página</string>
+    <string name="web_error_desc">Revisa tu conexión o verifica la URL en Cuentas.</string>
+    <string name="btn_retry">Reintentar</string>
+    <string name="btn_open_browser">Abrir en navegador</string>
+    <string name="invalid_url">Introduce una URL https:// válida</string>
+</resources>

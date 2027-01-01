@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_workspace"
+        android:icon="@drawable/ic_workspace"
+        android:title="@string/nav_workspace" />
+    <item
+        android:id="@+id/nav_accounts"
+        android:icon="@drawable/ic_accounts"
+        android:title="@string/nav_accounts" />
+    <item
+        android:id="@+id/nav_prompts"
+        android:icon="@drawable/ic_prompts"
+        android:title="@string/nav_prompts" />
+    <item
+        android:id="@+id/nav_support"
+        android:icon="@drawable/ic_support"
+        android:title="@string/nav_support" />
+</menu>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Clean White Premium Palette -->
+    <color name="mm_bg">#F8FAFC</color>
+    <color name="mm_surface">#FFFFFF</color>
+    <color name="mm_surface_subtle">#F1F5F9</color>
+    <color name="mm_border">#E2E8F0</color>
+    <color name="mm_border_strong">#CBD5E1</color>
+
+    <color name="mm_ink">#0F172A</color>
+    <color name="mm_ink_secondary">#475569</color>
+    <color name="mm_ink_muted">#64748B</color>
+    <color name="mm_ink_inverse">#FFFFFF</color>
+
+    <!-- Status & Functional Accents -->
+    <color name="mm_emerald">#10B981</color>
+    <color name="mm_emerald_bg">#ECFDF5</color>
+    <color name="mm_emerald_text">#047857</color>
+
+    <color name="mm_sky">#0284C7</color>
+    <color name="mm_sky_bg">#F0F9FF</color>
+
+    <color name="mm_amber">#D97706</color>
+    <color name="mm_amber_bg">#FFFBEB</color>
+
+    <color name="mm_danger">#DC2626</color>
+    <color name="mm_danger_bg">#FEF2F2</color>
+
+    <color name="mm_ripple">#140F172A</color>
+</resources>
